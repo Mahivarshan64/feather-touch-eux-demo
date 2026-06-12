@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Feather Touch Aesthetic Clinic | Before & After Results</title>
+  <meta name="description" content="Real client results from Feather Touch Aesthetic Clinic in Bangalore. Before and after photos for skin, hair, and aesthetic treatments.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bodoni Moda"', 'Georgia', 'serif'],
+            sans: ['Jost', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans">
+
+<!-- NAV -->
+<nav class="site-nav" id="site-nav">
+  <div class="w-full flex items-center justify-between">
+    <a href="index.html" class="flex items-center" style="text-decoration:none;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;margin-right:0.6rem;margin-top:-3px;" aria-hidden="true">
+        <path d="M3 21C6 18 15 9 21 3" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M9 15C11.5 12 16.5 7.5 21 6" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+        <path d="M12 12C14.5 9 18.5 5.5 21 4.5" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+        <path d="M6 18C8.5 15 13.5 10.5 18 9" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+        <path d="M9 15C7 13.5 5 11 4.5 8" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+        <path d="M12 12C10 10.5 8 8 7.5 5.5" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+        <path d="M15 9C13 7.5 11 5 10.5 3" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+      </svg>
+      <span style="font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:1.35rem;font-weight:400;color:var(--canvas);letter-spacing:0.02em;white-space:nowrap;">Feather Touch</span>
+    </a>
+    <div class="hidden lg:flex items-center gap-10">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="academy.html" class="nav-link">Academy</a>
+      <a href="gallery.html" class="nav-link active">Gallery</a>
+      <a href="about.html" class="nav-link">About</a>
+      <div style="width:1px;height:1rem;background:rgba(255,255,255,0.15);"></div>
+      <a href="contact.html" class="nav-cta">Book</a>
+    </div>
+    <button id="mobile-menu-btn" class="lg:hidden" style="color:var(--canvas);background:none;border:none;font-size:1.2rem;cursor:pointer;padding:0.25rem;" aria-label="Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+  <div id="mobile-menu">
+    <div class="w-full flex flex-col gap-3 py-2">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="academy.html" class="nav-link">Academy</a>
+      <a href="gallery.html" class="nav-link active">Gallery</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-cta" style="width:fit-content;margin-top:0.5rem;">Book Consultation</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative overflow-hidden flex items-center hero-animated-bg" style="min-height:62svh;padding-top:6rem;padding-bottom:4rem;">
+  <div class="hero-blobs-container">
+    <div class="hero-blob"></div>
+  </div>
+  <!-- Faded italic & in background -->
+  <div class="absolute pointer-events-none select-none" aria-hidden="true" style="left:50%;top:50%;transform:translate(-50%,-50%);font-family:'Bodoni Moda',serif;font-size:clamp(14rem,34vw,30rem);line-height:1;color:var(--canvas);opacity:0.028;font-weight:400;font-style:italic;">&amp;</div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 w-full text-center hero-content-parallax" style="position:relative;z-index:1;">
+    <div class="reveal" style="max-width:36rem;margin:0 auto;text-align:center;">
+      <p class="label-sm text-center" style="color:var(--gold);margin-bottom:1.5rem;text-align:center;">Real results</p>
+      <h1 class="display-xl text-center" style="color:var(--canvas);text-align:center;">Before<br><span style="color:var(--gold);">&amp; After</span></h1>
+      <p class="text-center" style="color:oklch(60% 0.012 38);font-size:1rem;line-height:1.8;margin-top:1.75rem;text-align:center;">
+        Every result shown was achieved at our clinic. No filters, no retouching, no stock imagery.
+      </p>
+    </div>
+  </div>
+  <!-- Smooth color blend divider (dark to light with specific canvas-2 blending value) -->
+  <div class="section-blend-to-light" style="--canvas-blend-rgb: var(--canvas-2-rgb);"></div>
+</section>
+
+<!-- FILTER TABS -->
+<div style="background:var(--canvas-2);border-bottom:1px solid var(--line);position:sticky;top:70px;z-index:30;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 mobile-compact-py">
+    <!-- Gallery Filter Tabs -->
+    <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="skin">SKIN</button>
+        <button class="filter-btn" data-filter="hair">HAIR</button>
+        <button class="filter-btn" data-filter="laser">LASER</button>
+        <button class="filter-btn" data-filter="nails-lashes">NAILS & LASHES</button>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY GRID -->
+<section style="background:var(--canvas);padding:3rem 0 5rem;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+        <!-- 12 Mixed Results -->
+        <div class="gallery-item" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Skin glow beauty close-up" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <img src="images/service-peels.webp" alt="Chemical peel clinical application" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all hair">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">HAIR</span>
+          <img src="images/service-hair.webp" alt="Dermatological scalp analysis check" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all laser">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">LASER</span>
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Radiant skin glow close-up" data-lb loading="lazy">
+        </div>
+        
+        <!-- BEFORE/AFTER -->
+        <div class="gallery-item text-center" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <div class="relative w-full overflow-hidden" style="aspect-ratio:4/3;">
+            <img src="images/ba-texture.webp" alt="Skin texture close-up" data-lb loading="lazy" class="w-full h-full object-cover">
+            <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%);z-index:2;pointer-events:none;"></div>
+            <div style="position:absolute;bottom:0.5rem;left:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">BEFORE</div>
+            <div style="position:absolute;bottom:0.5rem;right:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">AFTER</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="all nails-lashes">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">NAILS & LASHES</span>
+          <img src="images/service-nails-lashes.webp" alt="Premium lash extensions close-up" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <img src="images/service-pigmentation.webp" alt="Anti-aging forehead line correction detail" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all nails-lashes">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">NAILS & LASHES</span>
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Luxury gel extensions manicured nails" data-lb loading="lazy">
+        </div>
+
+        <!-- BEFORE/AFTER -->
+        <div class="gallery-item text-center" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <div class="relative w-full overflow-hidden" style="aspect-ratio:4/3;">
+            <img src="images/ba-peels.webp" alt="Dermatology chemical peel application" data-lb loading="lazy" class="w-full h-full object-cover">
+            <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%);z-index:2;pointer-events:none;"></div>
+            <div style="position:absolute;bottom:0.5rem;left:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">BEFORE</div>
+            <div style="position:absolute;bottom:0.5rem;right:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">AFTER</div>
+          </div>
+        </div>
+
+        <!-- BEFORE/AFTER -->
+        <div class="gallery-item text-center" data-category="all hair">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">HAIR</span>
+          <div class="relative w-full overflow-hidden" style="aspect-ratio:4/3;">
+            <img src="images/ba-hair.webp" alt="Hair restoration density close-up" data-lb loading="lazy" class="w-full h-full object-cover">
+            <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%);z-index:2;pointer-events:none;"></div>
+            <div style="position:absolute;bottom:0.5rem;left:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">BEFORE</div>
+            <div style="position:absolute;bottom:0.5rem;right:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">AFTER</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <img src="images/service-hydra.webp" alt="Skin clarity cheek profile" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Overall skin radiance mask close-up" data-lb loading="lazy">
+        </div>
+
+        <!-- 4 Skin results -->
+        <div class="gallery-item" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80" alt="Chemical peel application close-up" data-lb loading="lazy">
+        </div>
+
+        <!-- BEFORE/AFTER -->
+        <div class="gallery-item text-center" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <div class="relative w-full overflow-hidden" style="aspect-ratio:4/3;">
+            <img src="images/ba-texture.webp" alt="Skin pigmentation correction result" data-lb loading="lazy" class="w-full h-full object-cover">
+            <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%);z-index:2;pointer-events:none;"></div>
+            <div style="position:absolute;bottom:0.5rem;left:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">BEFORE</div>
+            <div style="position:absolute;bottom:0.5rem;right:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">AFTER</div>
+          </div>
+        </div>
+
+        <!-- BEFORE/AFTER -->
+        <div class="gallery-item text-center" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <div class="relative w-full overflow-hidden" style="aspect-ratio:4/3;">
+            <img src="images/ba-peels.webp" alt="Acne scar texture reduction result" data-lb loading="lazy" class="w-full h-full object-cover">
+            <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%);z-index:2;pointer-events:none;"></div>
+            <div style="position:absolute;bottom:0.5rem;left:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">BEFORE</div>
+            <div style="position:absolute;bottom:0.5rem;right:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">AFTER</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="all skin">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">SKIN</span>
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="Anti-aging smooth skin result" data-lb loading="lazy">
+        </div>
+
+        <!-- 4 Hair results -->
+        <div class="gallery-item" data-category="all hair">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">HAIR</span>
+          <img src="images/service-hair.webp" alt="PRP scalp treatment checks" data-lb loading="lazy">
+        </div>
+
+        <!-- BEFORE/AFTER -->
+        <div class="gallery-item text-center" data-category="all hair">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">HAIR</span>
+          <div class="relative w-full overflow-hidden" style="aspect-ratio:4/3;">
+            <img src="images/ba-hair.webp" alt="Hair thickness restoration results" data-lb loading="lazy" class="w-full h-full object-cover">
+            <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%);z-index:2;pointer-events:none;"></div>
+            <div style="position:absolute;bottom:0.5rem;left:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">BEFORE</div>
+            <div style="position:absolute;bottom:0.5rem;right:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">AFTER</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="all hair">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">HAIR</span>
+          <img src="images/services-hair-bg.webp" alt="Trichology density improvement" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all hair">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">HAIR</span>
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80" alt="Shining healthy hair growth" data-lb loading="lazy">
+        </div>
+
+        <!-- 4 Laser results -->
+        <div class="gallery-item" data-category="all laser">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">LASER</span>
+          <img src="images/service-laser.webp" alt="Clinical laser device session" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all laser">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">LASER</span>
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Laser skin resurfacing glow" data-lb loading="lazy">
+        </div>
+
+        <!-- BEFORE/AFTER -->
+        <div class="gallery-item text-center" data-category="all laser">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">LASER</span>
+          <div class="relative w-full overflow-hidden" style="aspect-ratio:4/3;">
+            <img src="images/ba-laser-hair.webp" alt="Laser pigmentation spot removal" data-lb loading="lazy" class="w-full h-full object-cover">
+            <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%);z-index:2;pointer-events:none;"></div>
+            <div style="position:absolute;bottom:0.5rem;left:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">BEFORE</div>
+            <div style="position:absolute;bottom:0.5rem;right:0.5rem;background:rgba(10,7,5,0.75);color:var(--gold);font-size:0.6rem;padding:2px 6px;border-radius:2px;font-weight:600;letter-spacing:0.05em;z-index:3;" class="label-xs">AFTER</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="all laser">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">LASER</span>
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="Laser skin clarity glow" data-lb loading="lazy">
+        </div>
+
+        <!-- 4 Nails & Lashes results -->
+        <div class="gallery-item" data-category="all nails-lashes">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">NAILS & LASHES</span>
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Gel nail art closeup" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all nails-lashes">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">NAILS & LASHES</span>
+          <img src="images/service-nails-lashes.webp" alt="Full volume lash extensions" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all nails-lashes">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">NAILS & LASHES</span>
+          <img src="images/service-nails-lashes.webp" alt="Acrylic nail custom design painting" data-lb loading="lazy">
+        </div>
+        <div class="gallery-item" data-category="all nails-lashes">
+          <span style="position:absolute;top:0.75rem;left:0.75rem;background:var(--gold);color:#fff;font-size:0.55rem;padding:2px 6px;border-radius:2px;font-weight:bold;z-index:3;text-transform:uppercase;">NAILS & LASHES</span>
+          <img src="images/service-nails-lashes.webp" alt="Natural lash lift and tint" data-lb loading="lazy">
+        </div>
+    </div>
+
+
+    <!-- Social pull -->
+    <div style="border:1px solid var(--line);padding:2.5rem 2rem;margin-top:2rem;text-align:center;" class="reveal">
+      <p style="font-family:'Bodoni Moda',serif;font-size:1.35rem;color:var(--ink);font-style:italic;">More results on Instagram</p>
+      <p style="color:var(--ink-3);font-size:0.85rem;margin:0.75rem 0 1.5rem;">43.6K followers. Weekly before & after updates, client stories, and treatment insights.</p>
+      <a href="https://instagram.com/feather_touch_aesthetic_clinic" target="_blank" rel="noopener" class="btn-outline-dark">
+        <i class="fab fa-instagram" style="margin-right:0.5rem;"></i> @feather_touch_aesthetic_clinic
+      </a>
+    </div>
+
+  </div>
+  <!-- Smooth color blend divider (light to dark) -->
+  <div class="section-blend-to-dark"></div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--ink);padding:6rem 0;text-align:center;" class="reveal">
+  <div class="max-w-2xl mx-auto px-6">
+    <p class="label-sm" style="color:var(--gold);margin-bottom:1.5rem;">Your results, next</p>
+    <h2 class="display-lg" style="color:var(--canvas);">See what's<br><span style="color:var(--gold);">possible for you</span></h2>
+    <p style="color:oklch(62% 0.012 38);font-size:1rem;line-height:1.8;margin-top:1.5rem;">
+      Every journey begins with an honest conversation about what is achievable. Book a free consultation with our dermatologists.
+    </p>
+    <div style="margin-top:2.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="contact.html" class="btn-outline">Book free consultation</a>
+      <a href="tel:09900983048" class="btn-text" style="color:oklch(55% 0.01 38);">099009 83048</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:var(--ink);padding:4rem 0 2rem;border-top:1px solid var(--line-dark);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-10 pb-10" style="border-bottom:1px solid var(--line-dark);">
+      <div class="col-span-2 lg:col-span-1">
+        <a href="index.html" style="display:flex;align-items:center;gap:0.75rem;text-decoration:none;margin-bottom:1.25rem;">
+          <span style="font-family:'Bodoni Moda',serif;font-size:1rem;color:var(--canvas);">Feather Touch</span>
+        </a>
+        <p style="font-size:0.8rem;color:oklch(50% 0.01 28);line-height:1.7;">Luxury aesthetic clinic & academy. Bengaluru.</p>
+      </div>
+      <div>
+        <p class="label-xs" style="color:oklch(45% 0.01 28);margin-bottom:1.25rem;">Pages</p>
+        <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;">
+          <li><a href="index.html" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Home</a></li>
+          <li><a href="services.html" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Services</a></li>
+          <li><a href="academy.html" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Academy</a></li>
+          <li><a href="gallery.html" style="font-size:0.82rem;color:var(--gold);text-decoration:none;">Gallery</a></li>
+          <li><a href="about.html" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">About</a></li>
+          <li><a href="contact.html" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label-xs" style="color:oklch(45% 0.01 28);margin-bottom:1.25rem;">Contact</p>
+        <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.8rem;">
+          <li><a href="tel:09900983048" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">099009 83048</a></li>
+          <li style="font-size:0.82rem;color:oklch(50% 0.01 28);line-height:1.6;">2nd Floor, B&A Square-II,<br>Jayanagar, Bengaluru 560041</li>
+          <li style="font-size:0.82rem;color:oklch(50% 0.01 28);">Tue – Sun: 10 AM – 8 PM</li>
+        </ul>
+      </div>
+      <div>
+        <a href="contact.html" style="display:block;font-size:0.72rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink);background:var(--gold);padding:0.875rem 1.25rem;text-align:center;text-decoration:none;">Book Consultation</a>
+      </div>
+    </div>
+    <div style="padding-top:1.75rem;">
+      <p class="label-xs" style="color:oklch(35% 0.01 28);">&copy; 2026 Feather Touch Aesthetic Clinic & Academy. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/main.js"></script>
+<script>
+  // Update filter button styling and trigger filtering on click
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('active');
+      });
+      this.classList.add('active');
+      const category = this.dataset.filter;
+      filterItems(category, '.gallery-item', '.filter-btn');
+    });
+  });
+</script>
+</body>
+</html>

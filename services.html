@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Feather Touch Aesthetic Clinic | Bangalore</title>
+  <meta name="description"
+    content="Expert skin, hair, laser, nail and lash treatments at Feather Touch Aesthetic Clinic in Jayanagar, Bangalore. Book a free consultation today.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bodoni Moda"', 'Georgia', 'serif'],
+            sans: ['Jost', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="font-sans">
+
+  <!-- NAV -->
+  <nav class="site-nav" id="site-nav">
+    <div class="w-full flex items-center justify-between">
+      <a href="index.html" class="flex items-center" style="text-decoration:none;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;margin-right:0.6rem;margin-top:-3px;" aria-hidden="true">
+          <path d="M3 21C6 18 15 9 21 3" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M9 15C11.5 12 16.5 7.5 21 6" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+          <path d="M12 12C14.5 9 18.5 5.5 21 4.5" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+          <path d="M6 18C8.5 15 13.5 10.5 18 9" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+          <path d="M9 15C7 13.5 5 11 4.5 8" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+          <path d="M12 12C10 10.5 8 8 7.5 5.5" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+          <path d="M15 9C13 7.5 11 5 10.5 3" stroke="var(--gold)" stroke-width="1.25" stroke-linecap="round"/>
+        </svg>
+        <span style="font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:1.35rem;font-weight:400;color:var(--canvas);letter-spacing:0.02em;white-space:nowrap;">Feather Touch</span>
+      </a>
+      <div class="hidden lg:flex items-center gap-10">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="academy.html" class="nav-link">Academy</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div style="width:1px;height:1rem;background:rgba(255,255,255,0.15);"></div>
+        <a href="contact.html" class="nav-cta">Book</a>
+      </div>
+      <button id="mobile-menu-btn" class="lg:hidden"
+        style="color:var(--canvas);background:none;border:none;font-size:1.2rem;cursor:pointer;padding:0.25rem;"
+        aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobile-menu">
+      <div class="w-full flex flex-col gap-3 py-2">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="academy.html" class="nav-link">Academy</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-cta" style="width:fit-content;margin-top:0.5rem;">Book Consultation</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden flex items-center hero-animated-bg"
+    style="min-height:62svh;padding-top:6rem;padding-bottom:4rem;">
+    <div class="hero-blobs-container">
+      <div class="hero-blob"></div>
+    </div>
+    <!-- Faded background number -->
+    <div class="absolute pointer-events-none select-none" aria-hidden="true"
+      style="right:4%;top:50%;transform:translateY(-50%);font-family:'Bodoni Moda',serif;font-size:clamp(10rem,24vw,22rem);line-height:1;color:var(--canvas);opacity:0.025;font-weight:400;letter-spacing:-0.05em;">
+      15</div>
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 w-full text-center hero-content-parallax" style="position:relative;z-index:1;">
+      <div class="reveal" style="max-width:38rem;margin:0 auto;text-align:center;">
+        <p class="label-sm text-center" style="color:var(--gold);margin-bottom:1.5rem;text-align:center;">Full treatment menu</p>
+        <h1 class="display-xl text-center" style="color:var(--canvas);text-align:center;">Our<br><span style="color:var(--gold);">Treatments</span></h1>
+        <p class="text-center"
+          style="color:oklch(60% 0.012 38);font-size:1rem;line-height:1.8;margin-top:1.75rem;max-width:30rem;margin-left:auto;margin-right:auto;text-align:center;">
+          Five categories. Every treatment designed around your result. Free consultation included with every first
+          visit.
+        </p>
+      </div>
+    </div>
+    <!-- Smooth color blend divider (dark to light with specific canvas-2 blending value) -->
+    <div class="section-blend-to-light" style="--canvas-blend-rgb: var(--canvas-2-rgb);"></div>
+  </section>
+
+  <!-- STICKY CATEGORY NAV -->
+  <div style="background:var(--canvas-2);border-bottom:1px solid var(--line);position:sticky;top:70px;z-index:30;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div style="display:flex;gap:0;overflow-x:auto;-webkit-overflow-scrolling:touch;">
+        <a href="#skin"
+          style="padding:1rem 1.5rem;font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:all 0.2s;"
+          onmouseover="this.style.color='var(--ink)';this.style.borderBottomColor='var(--gold)'"
+          onmouseout="this.style.color='var(--ink-3)';this.style.borderBottomColor='transparent'">Skin</a>
+        <a href="#hair"
+          style="padding:1rem 1.5rem;font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:all 0.2s;"
+          onmouseover="this.style.color='var(--ink)';this.style.borderBottomColor='var(--gold)'"
+          onmouseout="this.style.color='var(--ink-3)';this.style.borderBottomColor='transparent'">Hair</a>
+        <a href="#laser"
+          style="padding:1rem 1.5rem;font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:all 0.2s;"
+          onmouseover="this.style.color='var(--ink)';this.style.borderBottomColor='var(--gold)'"
+          onmouseout="this.style.color='var(--ink-3)';this.style.borderBottomColor='transparent'">Laser</a>
+        <a href="#nails"
+          style="padding:1rem 1.5rem;font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:all 0.2s;"
+          onmouseover="this.style.color='var(--ink)';this.style.borderBottomColor='var(--gold)'"
+          onmouseout="this.style.color='var(--ink-3)';this.style.borderBottomColor='transparent'">Nails & Lashes</a>
+        <a href="#wellness"
+          style="padding:1rem 1.5rem;font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:all 0.2s;"
+          onmouseover="this.style.color='var(--ink)';this.style.borderBottomColor='var(--gold)'"
+          onmouseout="this.style.color='var(--ink-3)';this.style.borderBottomColor='transparent'">Wellness</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKIN TREATMENTS -->
+  <section id="skin" style="background:var(--canvas);padding:6rem 0;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <!-- Skin Section Header (Asymmetric Layout: Text LEFT, Image RIGHT) -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-16 reveal">
+        <div class="lg:col-span-7" style="border-left: 4px solid var(--gold); padding-left: 2.5rem;">
+          <p class="label-sm" style="color:var(--gold);margin-bottom:0.75rem;">Category 01</p>
+          <h2 class="display-lg" style="color:var(--ink);margin-bottom:1.5rem;">Skin</h2>
+          <p style="font-size:1.05rem;line-height:1.8;color:var(--ink-2);max-width:32rem;">
+            Our skin treatments combine clinical-grade technology with personalised protocols. Each session begins with
+            a detailed skin analysis. Results are measured, documented, and optimised over time.
+          </p>
+        </div>
+        <div class="lg:col-span-5 relative">
+          <div
+            style="border: 3px solid var(--gold); box-shadow: 0 10px 40px rgba(255, 107, 0, 0.15); border-radius: 16px; overflow: hidden; aspect-ratio: 4/3;">
+            <img src="images/services-skin-bg.webp" alt="Skin treatments banner" class="w-full h-full object-cover">
+          </div>
+          <div
+            style="position: absolute; top: -15px; right: -15px; width: 60px; height: 60px; border: 2px solid var(--gold); border-radius: 50%; opacity: 0.2; pointer-events: none; z-index: -1;">
+          </div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>01</span>
+          <div class="treatment-body">
+            <h3>Chemical Peels</h3>
+            <p>Meline and Carbon Spectra peeling for deep pigmentation correction, skin resurfacing, and anti-aging.
+              Multiple formulations matched to skin type and condition. Series of 3–6 sessions recommended.</p>
+          </div>
+          <span class="treatment-arrow">45–60 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>02</span>
+          <div class="treatment-body">
+            <h3>Hydra Platinum Facial</h3>
+            <p>Premium multi-step hydration treatment combining deep cleansing, extraction, and intensive hydration.
+              Leaves skin instantly luminous. Ideal monthly maintenance protocol.</p>
+          </div>
+          <span class="treatment-arrow">60 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>03</span>
+          <div class="treatment-body">
+            <h3>Pigmentation Treatment</h3>
+            <p>Targeted correction of melasma, post-acne marks, sun spots, and uneven tone using advanced laser and
+              light therapies combined with topical protocols.</p>
+          </div>
+          <span class="treatment-arrow">30–45 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>04</span>
+          <div class="treatment-body">
+            <h3>Acne & Acne Scar Treatment</h3>
+            <p>Comprehensive acne management combining extractions, salicylic peels, LED therapy, and prescription
+              topicals. Scar revision via microneedling and fractional laser.</p>
+          </div>
+          <span class="treatment-arrow">45 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>05</span>
+          <div class="treatment-body">
+            <h3>Anti-Aging Treatments</h3>
+            <p>Combination protocols addressing fine lines, volume loss, and skin laxity. Botox, fillers,
+              radiofrequency, and collagen stimulation performed by experienced dermatologists.</p>
+          </div>
+          <span class="treatment-arrow">30–60 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>06</span>
+          <div class="treatment-body">
+            <h3>Microneedling (Dermaroller)</h3>
+            <p>Collagen induction therapy for scar reduction, pore refinement, and overall skin texture improvement.
+              Performed under numbing cream. Visible results from session two.</p>
+          </div>
+          <span class="treatment-arrow">45 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>07</span>
+          <div class="treatment-body">
+            <h3>Under-Eye Treatment</h3>
+            <p>Targeted correction for dark circles, puffiness, and hollowing. Combines topical retinoids, PRP, and
+              hyaluronic acid filler as appropriate.</p>
+          </div>
+          <span class="treatment-arrow">30 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>08</span>
+          <div class="treatment-body">
+            <h3>Tan Removal & Brightening</h3>
+            <p>Multi-session skin brightening to correct sun tan, dullness, and uneven tone. Chemical exfoliation
+              combined with vitamin C infusion.</p>
+          </div>
+          <span class="treatment-arrow">45 min →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAIR TREATMENTS -->
+  <section id="hair" style="background:var(--canvas-2);padding:6rem 0;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <!-- Hair Section Header (Asymmetric Layout: Image LEFT, Text RIGHT) -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-16 reveal">
+        <div class="lg:col-span-5 relative order-last lg:order-first">
+          <div
+            style="border: 3px solid var(--gold); box-shadow: 0 10px 40px rgba(255, 107, 0, 0.15); border-radius: 16px; overflow: hidden; aspect-ratio: 4/3;">
+            <img src="images/services-hair-bg.webp" alt="Hair treatments banner" class="w-full h-full object-cover">
+          </div>
+          <div
+            style="position: absolute; top: -15px; left: -15px; width: 60px; height: 60px; border: 2px solid var(--gold); border-radius: 50%; opacity: 0.2; pointer-events: none; z-index: -1;">
+          </div>
+        </div>
+        <div class="lg:col-span-7" style="border-left: 4px solid var(--gold); padding-left: 2.5rem;">
+          <p class="label-sm" style="color:var(--gold);margin-bottom:0.75rem;">Category 02</p>
+          <h2 class="display-lg" style="color:var(--ink);margin-bottom:1.5rem;">Hair</h2>
+          <p style="font-size:1.05rem;line-height:1.8;color:var(--ink-2);max-width:32rem;">
+            Every hair concern starts with a detailed scalp analysis. Our dermatologists identify the root cause before
+            recommending a treatment path.
+          </p>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>01</span>
+          <div class="treatment-body">
+            <h3>PRP Hair Restoration</h3>
+            <p>Platelet-Rich Plasma therapy using your own growth factors to stimulate follicles and reduce hair fall.
+              4–6 sessions recommended. Visible results from session 3.</p>
+          </div>
+          <span class="treatment-arrow">45 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>02</span>
+          <div class="treatment-body">
+            <h3>GFC (Growth Factor Concentrate)</h3>
+            <p>Next-generation hair restoration using concentrated growth factors for superior results over traditional
+              PRP. Fewer sessions required. Clinically proven efficacy.</p>
+          </div>
+          <span class="treatment-arrow">45 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>03</span>
+          <div class="treatment-body">
+            <h3>Scalp Treatment & Analysis</h3>
+            <p>Detailed trichoscopy-based scalp analysis followed by a tailored protocol. Addresses dandruff, seborrheic
+              dermatitis, and scalp inflammation.</p>
+          </div>
+          <span class="treatment-arrow">60 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>04</span>
+          <div class="treatment-body">
+            <h3>Hair Spa & Nourishment</h3>
+            <p>Deep conditioning treatment for damaged, dry, or chemically treated hair. Restores moisture, strength,
+              and shine in one session.</p>
+          </div>
+          <span class="treatment-arrow">60–90 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>05</span>
+          <div class="treatment-body">
+            <h3>Hair Botox Treatment</h3>
+            <p>Deep keratin and protein repair that smooths frizz, repairs damage, and adds intense shine. Not a
+              chemical straightening — no harsh chemicals involved.</p>
+          </div>
+          <span class="treatment-arrow">90 min →</span>
+        </div>
+      </div>
+    </div>
+    <!-- Smooth color blend divider (light to dark) -->
+    <div class="section-blend-to-dark"></div>
+  </section>
+
+  <!-- LASER TREATMENTS -->
+  <section id="laser" style="background:var(--ink);padding:6rem 0;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <!-- Laser Section Header (Asymmetric Layout: Text LEFT, Image RIGHT) -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-16 reveal">
+        <div class="lg:col-span-7" style="border-left: 4px solid var(--gold); padding-left: 2.5rem;">
+          <p class="label-sm" style="color:var(--gold);margin-bottom:0.75rem;">Category 03</p>
+          <h2 class="display-lg" style="color:var(--canvas);margin-bottom:1.5rem;">Laser</h2>
+          <p style="font-size:1.05rem;line-height:1.8;color:oklch(62% 0.012 38);max-width:32rem;">
+            Clinical-grade laser systems operated exclusively by certified dermatologists. Diode, Q-Switch, and
+            fractional technologies for permanent, measurable results.
+          </p>
+        </div>
+        <div class="lg:col-span-5 relative">
+          <div
+            style="border: 3px solid var(--gold); box-shadow: 0 10px 40px rgba(255, 107, 0, 0.35); border-radius: 16px; overflow: hidden; aspect-ratio: 4/3;">
+            <img src="images/services-laser-bg.webp" alt="Laser treatments banner" class="w-full h-full object-cover">
+          </div>
+          <div
+            style="position: absolute; top: -15px; right: -15px; width: 60px; height: 60px; border: 2px solid var(--gold); border-radius: 50%; opacity: 0.2; pointer-events: none; z-index: -1;">
+          </div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="treatment-row treatment-row-dark">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>01</span>
+          <div class="treatment-body">
+            <h3>Laser Hair Removal (Diode)</h3>
+            <p>Permanent hair reduction using medical-grade diode laser. Safe for all skin tones including Indian and
+              darker skin. 6–8 sessions for long-lasting results.</p>
+          </div>
+          <span class="treatment-arrow">30–60 min →</span>
+        </div>
+        <div class="treatment-row treatment-row-dark">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>02</span>
+          <div class="treatment-body">
+            <h3>Q-Switch Laser (Carbon Peel / Pigmentation)</h3>
+            <p>Targets melanin for pigmentation correction, pore refinement, and brightening. Carbon facial (Hollywood
+              Peel) uses Q-Switch to deliver instant glow.</p>
+          </div>
+          <span class="treatment-arrow">30–45 min →</span>
+        </div>
+        <div class="treatment-row treatment-row-dark">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>03</span>
+          <div class="treatment-body">
+            <h3>Tattoo Removal</h3>
+            <p>Progressive removal using Q-Switch Nd:YAG laser. Multiple sessions depending on ink color, depth, and
+              tattoo age. Free patch test consultation available.</p>
+          </div>
+          <span class="treatment-arrow">30–45 min →</span>
+        </div>
+        <div class="treatment-row treatment-row-dark">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>04</span>
+          <div class="treatment-body">
+            <h3>Skin Resurfacing (Fractional Laser)</h3>
+            <p>Fractional CO2 or erbium laser for scar revision, texture refinement, pore reduction. Dramatic
+              improvement in 3–5 sessions.</p>
+          </div>
+          <span class="treatment-arrow">45–60 min →</span>
+        </div>
+        <div class="treatment-row treatment-row-dark">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>05</span>
+          <div class="treatment-body">
+            <h3>Photo Rejuvenation (IPL)</h3>
+            <p>Intense Pulsed Light for redness, broken capillaries, and sun damage correction. Non-ablative with
+              minimal downtime.</p>
+          </div>
+          <span class="treatment-arrow">30–45 min →</span>
+        </div>
+      </div>
+    </div>
+    <!-- Smooth color blend divider (dark to light with specific canvas-3 blending value) -->
+    <div class="section-blend-to-light" style="--canvas-blend-rgb: var(--canvas-3-rgb);"></div>
+  </section>
+
+  <!-- NAILS & LASHES -->
+  <section id="nails" style="background:var(--canvas-3);padding:6rem 0;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <!-- Nails & Lashes Section Header (Asymmetric Layout: Image LEFT, Text RIGHT) -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-16 reveal">
+        <div class="lg:col-span-5 relative order-last lg:order-first">
+          <div
+            style="border: 3px solid var(--gold); box-shadow: 0 10px 40px rgba(255, 107, 0, 0.15); border-radius: 16px; overflow: hidden; aspect-ratio: 4/3;">
+            <img src="images/service-nails-lashes.webp" alt="Nails and Lashes banner"
+              class="w-full h-full object-cover">
+          </div>
+          <div
+            style="position: absolute; top: -15px; left: -15px; width: 60px; height: 60px; border: 2px solid var(--gold); border-radius: 50%; opacity: 0.2; pointer-events: none; z-index: -1;">
+          </div>
+        </div>
+        <div class="lg:col-span-7" style="border-left: 4px solid var(--gold); padding-left: 2.5rem;">
+          <p class="label-sm" style="color:var(--gold);margin-bottom:0.75rem;">Category 04</p>
+          <h2 class="display-lg" style="color:var(--ink);margin-bottom:1.5rem;">Nails & Lashes</h2>
+          <p style="font-size:1.05rem;line-height:1.8;color:var(--ink-2);max-width:32rem;">
+            Dedicated specialists in nail art and lash extensions. For nail and lash appointments, contact: <a
+              href="tel:09845452666" style="color:var(--blush-2);text-decoration:none;font-weight:600;">9845452666</a>
+            or <a href="tel:09686282666"
+              style="color:var(--blush-2);text-decoration:none;font-weight:600;">9686282666</a>.
+          </p>
+        </div>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-px reveal d1" style="background:var(--line);">
+        <div style="background:var(--canvas-3);">
+          <div style="padding:2.5rem 2rem 0.5rem; border-left: 3px solid var(--gold);">
+            <p class="label-xs" style="color:var(--gold); font-weight: 600;">Nail Services</p>
+          </div>
+          <div class="treatment-row">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>01</span>
+            <div class="treatment-body">
+              <h3>Nail Art & Designs</h3>
+              <p>Custom nail art from minimal French to elaborate 3D designs. Freehand painting, stamping, foils, and
+                encapsulated art.</p>
+            </div>
+            <span class="treatment-arrow">60–90 min →</span>
+          </div>
+          <div class="treatment-row">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>02</span>
+            <div class="treatment-body">
+              <h3>Gel & Acrylic Extensions</h3>
+              <p>Hard gel and acrylic extensions for length and strength. Natural finish or art-ready canvas.
+                Maintenance every 3–4 weeks.</p>
+            </div>
+            <span class="treatment-arrow">90–120 min →</span>
+          </div>
+          <div class="treatment-row">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>03</span>
+            <div class="treatment-body">
+              <h3>Manicure & Pedicure</h3>
+              <p>Luxury care packages including spa soak, cuticle treatment, nail shaping, and polish application.</p>
+            </div>
+            <span class="treatment-arrow">45–60 min →</span>
+          </div>
+          <div class="treatment-row" style="border-bottom:1px solid var(--line);">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>04</span>
+            <div class="treatment-body">
+              <h3>Nail Removal & Repair</h3>
+              <p>Safe removal of gel, acrylic, or dip powder with cuticle conditioning and repair treatment.</p>
+            </div>
+            <span class="treatment-arrow">30–45 min →</span>
+          </div>
+        </div>
+        <div style="background:var(--canvas-2);">
+          <div style="padding:2.5rem 2rem 0.5rem; border-left: 3px solid var(--gold);">
+            <p class="label-xs" style="color:var(--gold); font-weight: 600;">Lash Services</p>
+          </div>
+          <div class="treatment-row">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>01</span>
+            <div class="treatment-body">
+              <h3>Classic Lash Extensions</h3>
+              <p>One extension per natural lash for a natural, enhanced look. Perfect for everyday wear or professional
+                settings.</p>
+            </div>
+            <span class="treatment-arrow">90 min →</span>
+          </div>
+          <div class="treatment-row">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>02</span>
+            <div class="treatment-body">
+              <h3>Volume & Mega Volume Lashes</h3>
+              <p>Multiple fine extensions per lash for dramatic fullness. Russian volume and mega volume styles
+                available.</p>
+            </div>
+            <span class="treatment-arrow">120 min →</span>
+          </div>
+          <div class="treatment-row">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>03</span>
+            <div class="treatment-body">
+              <h3>Lash Lift & Tint</h3>
+              <p>Permanent wave that lifts and curls natural lashes. Combined with tint for mascara-free enhancement.
+                Lasts 6–8 weeks.</p>
+            </div>
+            <span class="treatment-arrow">60 min →</span>
+          </div>
+          <div class="treatment-row" style="border-bottom:1px solid var(--line);">
+            <span class="treatment-num"
+              style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+                style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>04</span>
+            <div class="treatment-body">
+              <h3>Lash Fills & Removal</h3>
+              <p>Maintenance fills every 2–3 weeks to keep extensions fresh. Gentle removal when needed.</p>
+            </div>
+            <span class="treatment-arrow">45–60 min →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WELLNESS -->
+  <section id="wellness" style="background:var(--canvas);padding:6rem 0;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <!-- Wellness Section Header (Asymmetric Layout: Text LEFT, Image RIGHT) -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-16 reveal">
+        <div class="lg:col-span-7" style="border-left: 4px solid var(--gold); padding-left: 2.5rem;">
+          <p class="label-sm" style="color:var(--gold);margin-bottom:0.75rem;">Category 05</p>
+          <h2 class="display-lg" style="color:var(--ink);margin-bottom:1.5rem;">Wellness</h2>
+          <p style="font-size:1.05rem;line-height:1.8;color:var(--ink-2);max-width:32rem;">
+            Holistic wellness treatments that complement our clinical protocols. Designed to enhance overall skin health
+            and wellbeing.
+          </p>
+        </div>
+        <div class="lg:col-span-5 relative">
+          <div
+            style="border: 3px solid var(--gold); box-shadow: 0 10px 40px rgba(255, 107, 0, 0.15); border-radius: 16px; overflow: hidden; aspect-ratio: 4/3;">
+            <img src="images/service-hydra.webp" alt="Wellness treatments banner" class="w-full h-full object-cover">
+          </div>
+          <div
+            style="position: absolute; top: -15px; right: -15px; width: 60px; height: 60px; border: 2px solid var(--gold); border-radius: 50%; opacity: 0.2; pointer-events: none; z-index: -1;">
+          </div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>01</span>
+          <div class="treatment-body">
+            <h3>Body Polishing</h3>
+            <p>Full-body exfoliation and hydration treatment. Removes dead skin cells, improves texture, and delivers
+              immediate luminosity.</p>
+          </div>
+          <span class="treatment-arrow">60–90 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>02</span>
+          <div class="treatment-body">
+            <h3>De-Tan & Brightening Pack</h3>
+            <p>Body and facial de-tan treatment combining scrub, mask, and massage. Visible brightening in one session.
+            </p>
+          </div>
+          <span class="treatment-arrow">60 min →</span>
+        </div>
+        <div class="treatment-row">
+          <span class="treatment-num"
+            style="color:var(--gold); display:inline-flex; align-items:center; gap:0.5rem;"><span
+              style="width:6px; height:6px; background:var(--gold); border-radius:50%; display:inline-block;"></span>03</span>
+          <div class="treatment-body">
+            <h3>Nutritional Consultation</h3>
+            <p>Skin health through nutrition. Expert guidance on diet adjustments that complement your treatment
+              protocol for accelerated results.</p>
+          </div>
+          <span class="treatment-arrow">45 min →</span>
+        </div>
+      </div>
+    </div>
+    <!-- Smooth color blend divider (light to dark) -->
+    <div class="section-blend-to-dark"></div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:var(--ink);padding:6rem 0;text-align:center;" class="reveal">
+    <div class="max-w-2xl mx-auto px-6">
+      <p class="label-sm" style="color:var(--gold);margin-bottom:1.5rem;">Your first session is free</p>
+      <h2 class="display-lg" style="color:var(--canvas);">Start with a<br><span
+          style="color:var(--gold);">consultation</span></h2>
+      <p style="color:oklch(62% 0.012 38);font-size:1rem;line-height:1.8;margin-top:1.5rem;">
+        Not sure which treatment is right for you? Our doctors will assess your skin, understand your goals, and design
+        a personalised protocol.
+      </p>
+      <div style="margin-top:2.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn-outline">Book free consultation</a>
+        <a href="tel:09900983048" class="btn-text" style="color:oklch(55% 0.01 38);">099009 83048</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:var(--ink);padding:4rem 0 2rem;border-top:1px solid var(--line-dark);">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-10 pb-10" style="border-bottom:1px solid var(--line-dark);">
+        <div class="col-span-2 lg:col-span-1">
+          <a href="index.html"
+            style="display:flex;align-items:center;gap:0.75rem;text-decoration:none;margin-bottom:1.25rem;">
+            <span style="font-family:'Bodoni Moda',serif;font-size:1rem;color:var(--canvas);">Feather Touch</span>
+          </a>
+          <p style="font-size:0.8rem;color:oklch(50% 0.01 28);line-height:1.7;">Luxury aesthetic clinic & academy.
+            Bengaluru.</p>
+        </div>
+        <div>
+          <p class="label-xs" style="color:oklch(45% 0.01 28);margin-bottom:1.25rem;">Pages</p>
+          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;">
+            <li><a href="index.html" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Home</a>
+            </li>
+            <li><a href="services.html" style="font-size:0.82rem;color:var(--gold);text-decoration:none;">Services</a>
+            </li>
+            <li><a href="academy.html"
+                style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Academy</a></li>
+            <li><a href="gallery.html"
+                style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Gallery</a></li>
+            <li><a href="about.html" style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">About</a>
+            </li>
+            <li><a href="contact.html"
+                style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label-xs" style="color:oklch(45% 0.01 28);margin-bottom:1.25rem;">Contact</p>
+          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.8rem;">
+            <li><a href="tel:09900983048"
+                style="font-size:0.82rem;color:oklch(62% 0.01 28);text-decoration:none;">099009 83048</a></li>
+            <li style="font-size:0.82rem;color:oklch(50% 0.01 28);line-height:1.6;">2nd Floor, B&A
+              Square-II,<br>Jayanagar, Bengaluru 560041</li>
+            <li style="font-size:0.82rem;color:oklch(50% 0.01 28);">Tue – Sun: 10 AM – 8 PM</li>
+          </ul>
+        </div>
+        <div>
+          <a href="contact.html"
+            style="display:block;font-size:0.72rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink);background:var(--gold);padding:0.875rem 1.25rem;text-align:center;text-decoration:none;">Book
+            Consultation</a>
+        </div>
+      </div>
+      <div style="padding-top:1.75rem;">
+        <p class="label-xs" style="color:oklch(35% 0.01 28);">&copy; 2026 Feather Touch Aesthetic Clinic & Academy. All
+          rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
