@@ -1,5 +1,5 @@
 /* ================================================
-   FEATHER TOUCH — Main JS v2
+   MY SKIN MY HEALTH — Main JS v2
    ================================================ */
 
 // --- Mobile menu ---
@@ -50,13 +50,19 @@ if (counters.length) {
       const suffix = el.dataset.suffix || '';
       const prefix = el.dataset.prefix || '';
       const decimals = el.dataset.decimals ? parseInt(el.dataset.decimals) : 0;
+      const useComma = el.dataset.format === 'comma';
       const duration = 1600;
       const start = performance.now();
+      const formatNum = n => {
+        if (decimals) return n.toFixed(decimals);
+        const rounded = Math.round(n);
+        return useComma ? rounded.toLocaleString('en-US') : String(rounded);
+      };
       const run = now => {
         const p = Math.min((now - start) / duration, 1);
         const ease = 1 - Math.pow(1 - p, 3);
-        const val = ease * target;
-        el.textContent = prefix + (decimals ? val.toFixed(decimals) : Math.floor(val)) + suffix;
+        const val = p >= 1 ? target : ease * target;
+        el.textContent = prefix + formatNum(val) + suffix;
         if (p < 1) requestAnimationFrame(run);
       };
       requestAnimationFrame(run);
@@ -118,25 +124,29 @@ window.filterItems = function(category, groupSelector, btnSelector) {
   });
 };
 
-// --- Contact form ---
+// --- Contact form (opens WhatsApp) ---
 const form = document.getElementById('contact-form');
 if (form) {
-  form.addEventListener('submit', async e => {
+  form.addEventListener('submit', e => {
     e.preventDefault();
-    const btn = form.querySelector('[type="submit"]');
     const ok  = document.getElementById('form-success');
     const err = document.getElementById('form-error');
     if (ok) ok.classList.add('hidden');
     if (err) err.classList.add('hidden');
 
-    btn.disabled = true;
-    const orig = btn.textContent;
-    btn.textContent = 'Sending…';
+    const name = (form.querySelector('#name')?.value || '').trim();
+    const phone = (form.querySelector('#phone')?.value || '').trim();
+    const service = (form.querySelector('#service')?.value || '').trim();
+    const message = (form.querySelector('#message')?.value || '').trim();
 
-    await new Promise(r => setTimeout(r, 1400));
-    btn.disabled = false;
-    btn.textContent = orig;
-    form.reset();
+    const parts = ["Hi My Skin My Health, I'd like to book a consultation with Dr Pallavi Rathi."];
+    if (name) parts.push(`Name: ${name}`);
+    if (phone) parts.push(`Phone: ${phone}`);
+    if (service) parts.push(`Concern: ${service}`);
+    if (message) parts.push(`Note: ${message}`);
+
+    const waUrl = `https://wa.me/918422990990?text=${encodeURIComponent(parts.join(' | '))}`;
+    window.open(waUrl, '_blank', 'noopener');
     if (ok) ok.classList.remove('hidden');
   });
 }
